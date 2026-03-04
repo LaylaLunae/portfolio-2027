@@ -3,7 +3,7 @@
     display: flex;
     justify-content: space-between;
     align-items: stretch;
-    background-color: #9E1B1E;
+    background-color: var(--red);
     height: 70px;
     padding: 0;
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
@@ -38,7 +38,7 @@
     align-items: center;
     padding: 0 25px;
     height: 100%;
-    color: #F1EFEF;
+    color: var(--white);
     text-decoration: none;
     font-family: "Quattrocento", serif;
     font-size: 1.1rem;
@@ -46,8 +46,8 @@
 }
 
 .active {
-    background-color: #E1983E !important;
-    color: #F1EFEF !important;
+    background-color: var(--gold) !important;
+    color: var(--white) !important;
     font-weight: bold;
 }
 

@@ -1,15 +1,32 @@
+:root {
+  --deep-purple: #2a1541;
+  --gold: #e1983e;
+  --white: #f1efef;
+  --red: #9E1B1E;
+  --light-purple: #8C74B2;
+}
+
 html,
 body {
   margin: 0;
   padding: 0;
   width: 100%;
   min-height: 100vh;
-  background-color: #2A1541;
-  font-family: "Quattrocento", serif;
+  background-color: var(--deep-purple);
+  color: var(--white);
+  font-family: "Josefin Sans", sans-serif;
 }
 
-.titleHome {
-  color: #E1983E;
-  font-family: "Quattrocento";
-  font-style: normal;
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: "Quattrocento", serif;
+  color: var(--gold);
+  font-weight: normal;
+  margin: 0;
+  text-align: center;
+  padding-top: 3rem;
 }
