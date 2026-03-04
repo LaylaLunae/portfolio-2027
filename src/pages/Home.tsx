@@ -1,6 +1,6 @@
 import imageAccueil from '../assets/image-accueil.svg'
 
-function Accueil(){
+function Home(){
     return(
         <div>
             <img src={imageAccueil} alt="image avec logo"/>
@@ -10,4 +10,4 @@ function Accueil(){
 
 }
 
-export default Accueil
+export default Home

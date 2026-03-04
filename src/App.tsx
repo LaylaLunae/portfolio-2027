@@ -1,11 +1,14 @@
-import './App.css'
-import Home from './pages/Home'
+import './App.css';
+import Navbar from './components/Navbar';
+import Router from './components/Router';
+
 
 function App() {
   return (
     <>
       <div>
-        <Home/>
+        <Navbar />
+        <Router />
       </div>
     </>
   )
