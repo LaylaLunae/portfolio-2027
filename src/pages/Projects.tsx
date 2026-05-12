@@ -1,8 +1,8 @@
+import styles from './Projects.module.css';
 
-function Projects(){
-    return(
-        <div>
-            <h1 className="titleHome">Mes projets</h1>
+function Projects() {
+    return (
+        <div className={styles.projectsPage}>
         </div>
     )
 

@@ -1,0 +1,10 @@
+.projectsPage {
+    flex: 1;
+    min-height: 0;
+    width: 100%;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(to top left, var(--red) 0%, var(--deep-purple) 50%, var(--deep-purple) 100%);
+}
