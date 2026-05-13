@@ -10,6 +10,7 @@
     background: linear-gradient(to top left, var(--red) 0%, var(--deep-purple) 50%, var(--deep-purple) 100%);
 }
 
+/*
 .projectsPage::before {
     content: "";
     position: absolute;
@@ -33,3 +34,4 @@
     mask-image: linear-gradient(to bottom right, rgba(0, 0, 0, 1) 45%, rgba(0, 0, 0, 0) 70%);
     mask-mode: alpha;
 }
+*/
