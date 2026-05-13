@@ -1,3 +1,5 @@
+@import "tailwindcss";
+
 :root {
   --deep-purple: #2a1541;
   --gold: #e1983e;
