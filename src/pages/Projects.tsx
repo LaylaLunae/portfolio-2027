@@ -15,18 +15,20 @@ function Projects() {
             <Stars count={40} minSize={1} maxSize={3} margin={2} />
 
 
+
+            {/* Graphics section */}
             <ProjectsSection
                 text={{
                     text: "Graphismes",
                     color: "!text-white",
-                    position: "left-[21%] top-[15%]",
+                    position: "left-[55%] top-[25%]",
                     size: "text-7xl",
                     zIndex: 40
                 }}
                 principal_image={{
                     src: lune,
                     alt: "lune",
-                    position: "left-[5%] top-0",
+                    position: "left-[2%] top-0",
                     size: "w-112.5",
                     zIndex: 20
                 }}
@@ -34,26 +36,28 @@ function Projects() {
                     {
                         src: nuage_moyen,
                         alt: "nuage moyen",
-                        position: "left-0 top-[28%]",
+                        position: "left-[-15%] top-[43%]",
                         size: "w-112.5",
                         zIndex: 30
                     },
                     {
                         src: petit_nuage,
                         alt: "petit nuage",
-                        position: "left-[5%] top-[5%]",
-                        size: "w-87.5",
+                        position: "left-[15%] top-[20%]",
+                        size: "w-60",
                         zIndex: 10
                     }
                 ]}
             />
 
 
+
+            {/* Dev section */}
             <ProjectsSection
                 text={{
                     text: "Dev",
                     color: "!text-gold",
-                    position: "right-[36%] bottom-[20%]",
+                    position: "right-[100%] bottom-[30%]",
                     size: "text-7xl",
                     zIndex: 40
                 }}
@@ -68,7 +72,7 @@ function Projects() {
                     {
                         src: nuage_allonge,
                         alt: "nuage allonge",
-                        position: "right-[12%] bottom-0",
+                        position: "right-[20%] bottom-[-7%]",
                         size: "w-112.5",
                         zIndex: 20
                     }

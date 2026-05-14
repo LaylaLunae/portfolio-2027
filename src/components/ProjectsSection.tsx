@@ -29,39 +29,41 @@ interface ProjectSectionProps {
 // Component for button desing
 const ProjectsSection: React.FC<ProjectSectionProps> = ({ text, principal_image, clouds }) => {
     return (
-        <div>
-            {/* Principal image */}
-            <img
-                src={principal_image.src}
-                alt={principal_image.alt}
-                className={`absolute ${principal_image.position} ${principal_image.size}`}
-                style={{
-                    zIndex: principal_image.zIndex,
-                }}
-            />
-
-            {/* Text */}
-            <h2
-                className={`absolute ${text.size} ${text.position} m-0 font-quattrocento ${text.color} ${text.zIndex}`}
-                style={{
-                    zIndex: text.zIndex,
-                }}
-            >
-                {text.text}
-            </h2>
-
-            {/* Clouds */}
-            {clouds.map((cloud, index) => (
+        <div className={`absolute ${principal_image.position}`}>
+            <div className="relative">
+                {/* Principal image */}
                 <img
-                    key={index}
-                    src={cloud.src}
-                    alt={cloud.alt}
-                    className={`absolute ${cloud.position} ${cloud.size}`}
+                    src={principal_image.src}
+                    alt={principal_image.alt}
+                    className={`relative block object-contain ${principal_image.size}`}
                     style={{
-                        zIndex: cloud.zIndex,
+                        zIndex: principal_image.zIndex,
                     }}
                 />
-            ))}
+
+                {/* Text */}
+                <h2
+                    className={`absolute ${text.size} ${text.position} m-0 font-quattrocento leading-none whitespace-nowrap ${text.color}`}
+                    style={{
+                        zIndex: text.zIndex,
+                    }}
+                >
+                    {text.text}
+                </h2>
+
+                {/* Clouds */}
+                {clouds.map((cloud, index) => (
+                    <img
+                        key={index}
+                        src={cloud.src}
+                        alt={cloud.alt}
+                        className={`absolute object-contain ${cloud.position} ${cloud.size}`}
+                        style={{
+                            zIndex: cloud.zIndex,
+                        }}
+                    />
+                ))}
+            </div>
         </div>
     );
 };
