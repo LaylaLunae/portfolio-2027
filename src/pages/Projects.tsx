@@ -6,7 +6,7 @@ import nuage_moyen from '../assets/nuages/nuage-moyen.svg';
 import petit_nuage from '../assets/nuages/petit-nuage.svg';
 import soleil from '../assets/soleil.svg';
 import nuage_allonge from '../assets/nuages/nuage-allonge.svg';
-import ProjectsSection from '../components/ProjectsSection';
+import ProjectsButton from '../components/ProjectsButton';
 
 
 function Projects() {
@@ -17,7 +17,8 @@ function Projects() {
 
 
             {/* Graphics section */}
-            <ProjectsSection
+            <ProjectsButton
+                onClick={() => console.log('Direction la page Graphismes')}
                 text={{
                     text: "Graphismes",
                     color: "!text-white",
@@ -53,7 +54,8 @@ function Projects() {
 
 
             {/* Dev section */}
-            <ProjectsSection
+            <ProjectsButton
+                onClick={() => console.log('Direction la page Dev')}
                 text={{
                     text: "Dev",
                     color: "!text-gold",
