@@ -1,8 +1,8 @@
 
-function ComputerScience(){
-    return(
+function ComputerScience() {
+    return (
         <div>
-            <h1 className="titleHome">Projets informatique</h1>
+            <h1 className="titleHome">Projets informatiques</h1>
         </div>
     )
 

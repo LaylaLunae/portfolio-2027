@@ -1,4 +1,5 @@
 import React from 'react';
+import { useNavigate } from 'react-router-dom';
 
 // Image type
 interface ImageData {
@@ -23,13 +24,15 @@ interface ProjectsButtonProps {
     text: TextData;
     principal_image: ImageData;
     clouds: ImageData[];
-    onClick?: () => void;
+    to: string;
 }
 
-const ProjectsButton: React.FC<ProjectsButtonProps> = ({ text, principal_image, clouds, onClick }) => {
+const ProjectsButton: React.FC<ProjectsButtonProps> = ({ text, principal_image, clouds, to }) => {
+    const navigate = useNavigate();
+
     return (
         <button
-            onClick={onClick}
+            onClick={() => navigate(to)}
             className={`
                 bg-transparent border-none p-0 cursor-pointer text-left focus:outline-none block
                 absolute ${principal_image.position}

@@ -1,18 +1,21 @@
 import ProjectsButton from "./ProjectsButton"
-
-
 import lune from '../assets/lune.svg';
 import nuage_moyen from '../assets/nuages/nuage-moyen.svg';
 import petit_nuage from '../assets/nuages/petit-nuage.svg';
 import soleil from '../assets/soleil.svg';
 import nuage_allonge from '../assets/nuages/nuage-allonge.svg';
+import { getAllPages } from "../configs/PageData";
 
 function ProjectsSection() {
+    const sub_pages = getAllPages().filter(page => !page.navbar);
+    const graphicPath = sub_pages.find(p => p.id == 4)?.path || '/';
+    const computerPath = sub_pages.find(p => p.id == 5)?.path || '/';
+
     return (
         <>
             {/* Graphics section */}
             <ProjectsButton
-                onClick={() => console.log('Direction la page Graphismes')}
+                to={graphicPath}
                 text={{
                     text: "Graphismes",
                     color: "!text-white",
@@ -49,7 +52,7 @@ function ProjectsSection() {
 
             {/* Dev section */}
             <ProjectsButton
-                onClick={() => console.log('Direction la page Dev')}
+                to={computerPath}
                 text={{
                     text: "Dev",
                     color: "!text-gold",
