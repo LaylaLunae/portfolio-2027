@@ -1,16 +1,22 @@
+body {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    min-height: 100vh;
+    /* Déplace le background ici */
+    background: linear-gradient(to top, var(--red) 0%, var(--deep-purple) 50%, var(--deep-purple) 100%);
+    color: var(--white);
+    font-family: "Josefin Sans", sans-serif;
+}
+
 .homeContainer {
     display: flex;
     flex-direction: column;
-    justify-content: center;
     align-items: center;
-    min-height: calc(100vh - 70px);
-
-    background-image: url('../assets/fond-accueil.svg');
-    background-size: cover;
-    background-position: center bottom;
-    background-repeat: no-repeat;
-
-    text-align: center;
+    justify-content: center;
+    min-height: 80vh;
+    position: relative;
+    width: 100%;
 }
 
 .spacer {

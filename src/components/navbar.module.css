@@ -1,4 +1,7 @@
 .navbar {
+    position: relative;
+    z-index: 10;
+
     width: fit-content;
     margin: 20px auto;
     height: auto;
