@@ -1,4 +1,4 @@
-import styles from './Projects.module.css';
+import styles from './projects.module.css';
 import Stars from '../components/Stars';
 import ProjectsSection from '../components/ProjectsSection';
 

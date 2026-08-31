@@ -1,8 +1,7 @@
-body {
-    margin: 0;
-    padding: 0;
-    width: 100%;
+.homePage {
+    position: relative;
     min-height: 100vh;
+    width: 100%;
     background: linear-gradient(to top, var(--red) 0%, var(--deep-purple) 50%, var(--deep-purple) 100%);
     color: var(--white);
     font-family: "Josefin Sans", sans-serif;
@@ -13,7 +12,7 @@ body {
     flex-direction: column;
     align-items: center;
     justify-content: center;
-    min-height: 80vh;
+    min-height: 100vh;
     position: relative;
     width: 100%;
 }

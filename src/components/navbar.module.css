@@ -1,9 +1,11 @@
 .navbar {
-    position: relative;
-    z-index: 10;
+    position: fixed;
+    top: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 100;
 
     width: fit-content;
-    margin: 20px auto;
     height: auto;
     padding: 8px 16px;
 
