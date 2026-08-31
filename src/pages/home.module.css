@@ -3,7 +3,6 @@ body {
     padding: 0;
     width: 100%;
     min-height: 100vh;
-    /* Déplace le background ici */
     background: linear-gradient(to top, var(--red) 0%, var(--deep-purple) 50%, var(--deep-purple) 100%);
     color: var(--white);
     font-family: "Josefin Sans", sans-serif;
