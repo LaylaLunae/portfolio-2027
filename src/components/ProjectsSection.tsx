@@ -12,7 +12,7 @@ function ProjectsSection() {
     const computerPath = sub_pages.find(p => p.id == 5)?.path || '/';
 
     return (
-        <>
+        <div className="relative w-full h-full">
             {/* Graphics section */}
             <ProjectsButton
                 to={graphicPath}
@@ -77,7 +77,7 @@ function ProjectsSection() {
                     }
                 ]}
             />
-        </>
+        </div>
     );
 }
 
