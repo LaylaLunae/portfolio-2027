@@ -6,7 +6,7 @@ import Router from './components/Router';
 function App() {
   return (
     <>
-      <div>
+      <div className="appLayout">
         <Navbar />
         <Router />
       </div>
