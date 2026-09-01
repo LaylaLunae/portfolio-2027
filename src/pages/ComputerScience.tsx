@@ -1,8 +1,11 @@
+import PageContent from "../components/PageContent"
 
 function ComputerScience() {
     return (
         <div>
-            <h1 className="titleHome">Projets informatiques</h1>
+            <PageContent>
+                <h1 className="titleHome">Projets informatiques</h1>
+            </PageContent>
         </div>
     )
 

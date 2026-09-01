@@ -8,7 +8,7 @@ function Projects() {
     return (
         <div className={styles.projectsPage}>
             <Stars count={40} minSize={1} maxSize={3} margin={2} />
-            <PageContent>
+            <PageContent topPadding="2.5rem">
                 <ProjectsSection />
             </PageContent>
         </div>
