@@ -1,5 +1,6 @@
 import React from 'react';
 import { useNavigate } from 'react-router-dom';
+import css from './projectsbutton.module.css';
 
 // Image type
 interface ImageData {
@@ -34,14 +35,8 @@ const ProjectsButton: React.FC<ProjectsButtonProps> = ({ text, principal_image, 
         <button
             onClick={() => navigate(to)}
             className={`
-                bg-transparent border-none p-0 cursor-pointer text-left focus:outline-none block
-                absolute ${principal_image.position}
-                opacity-85
-                transition-all duration-300 ease-in-out
-                hover:opacity-100
-                hover:-translate-y-3
-                hover:drop-shadow-[0_20px_15px_rgba(0,0,0,0.5)]
-                group
+                ${css.projectButton}
+                ${principal_image.position}
             `}
             style={{
                 zIndex: principal_image.zIndex,
@@ -61,9 +56,15 @@ const ProjectsButton: React.FC<ProjectsButtonProps> = ({ text, principal_image, 
 
                 {/* Text */}
                 <h2
-                    className={`absolute ${text.size} ${text.position} m-0 font-quattrocento leading-none whitespace-nowrap ${text.color}
-                        transition-all duration-300 ease-in-out
-                        group-hover:drop-shadow-[0_8px_8px_rgba(0,0,0,0.5)]
+                    className={`absolute
+                                ${text.size}
+                                ${text.position}
+                                m-0
+                                font-quattrocento
+                                leading-none
+                                whitespace-nowrap
+                                ${text.color}
+                                ${css.text}
                         `}
                     style={{
                         zIndex: text.zIndex,

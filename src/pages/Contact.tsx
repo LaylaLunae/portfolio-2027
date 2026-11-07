@@ -1,8 +1,11 @@
+import PageContent from "../components/PageContent"
 
-function Contact(){
-    return(
+function Contact() {
+    return (
         <div>
-            <h1 className="titleHome">Contact</h1>
+            <PageContent>
+                <h1 className="titleHome">Contact</h1>
+            </PageContent>
         </div>
     )
 

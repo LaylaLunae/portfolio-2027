@@ -1,8 +1,11 @@
+import PageContent from "../components/PageContent"
 
-function AboutMe(){
-    return(
+function AboutMe() {
+    return (
         <div>
-            <h1 className="titleHome">A propos</h1>
+            <PageContent>
+                <h1 className="titleHome">A propos</h1>
+            </PageContent>
         </div>
     )
 
