@@ -60,7 +60,6 @@ const ProjectsButton: React.FC<ProjectsButtonProps> = ({ text, principal_image, 
                                 ${text.size}
                                 ${text.position}
                                 m-0
-                                font-quattrocento
                                 leading-none
                                 whitespace-nowrap
                                 ${text.color}

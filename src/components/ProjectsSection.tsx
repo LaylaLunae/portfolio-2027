@@ -1,9 +1,9 @@
 import ProjectsButton from "./ProjectsButton"
-import lune from '../assets/lune.svg';
-import nuage_moyen from '../assets/nuages/nuage-moyen.svg';
-import petit_nuage from '../assets/nuages/petit-nuage.svg';
-import soleil from '../assets/soleil.svg';
-import nuage_allonge from '../assets/nuages/nuage-allonge.svg';
+import lune from '../assets/images/lune.svg';
+import nuage_moyen from '../assets/images/nuages/nuage-moyen.svg';
+import petit_nuage from '../assets/images/nuages/petit-nuage.svg';
+import soleil from '../assets/images/soleil.svg';
+import nuage_allonge from '../assets/images/nuages/nuage-allonge.svg';
 import { getAllPages } from "../configs/PageData";
 
 function ProjectsSection() {

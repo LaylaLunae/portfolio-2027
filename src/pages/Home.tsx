@@ -1,4 +1,4 @@
-import imageAccueil from '../assets/image-accueil.svg'
+import imageAccueil from '../assets/images/image-accueil.svg'
 import Stars from '../components/Stars';
 import css from './home.module.css';
 import PageContent from '../components/PageContent';

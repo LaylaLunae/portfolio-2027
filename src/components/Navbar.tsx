@@ -2,7 +2,7 @@ import { NavLink } from 'react-router-dom';
 import type { PageData } from '../types/PageData';
 import type { ReactElement } from 'react';
 import { getAllPages } from '../configs/PageData';
-import logo from '../assets/logo-blanc.svg';
+import logo from '../assets/images/logo-blanc.svg';
 import css from './navbar.module.css';
 
 function Navbar() {
