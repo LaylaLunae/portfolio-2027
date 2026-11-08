@@ -20,14 +20,14 @@ function ProjectsSection() {
                     text: "Graphismes",
                     color: "text-white",
                     position: "left-[55%] top-[25%]",
-                    size: "text-7xl",
+                    size: "text-[16cqw]",
                     zIndex: 40
                 }}
                 principal_image={{
                     src: lune,
                     alt: "lune",
                     position: "left-[2%] top-0",
-                    size: "w-112.5",
+                    size: "w-[min(450px,40vw)]",
                     zIndex: 20
                 }}
                 clouds={[
@@ -35,14 +35,14 @@ function ProjectsSection() {
                         src: nuage_moyen,
                         alt: "nuage moyen",
                         position: "left-[-15%] top-[43%]",
-                        size: "w-112.5",
+                        size: "w-full",
                         zIndex: 30
                     },
                     {
                         src: petit_nuage,
                         alt: "petit nuage",
                         position: "left-[15%] top-[20%]",
-                        size: "w-60",
+                        size: "w-[53.33%]",
                         zIndex: 10
                     }
                 ]}
@@ -57,14 +57,14 @@ function ProjectsSection() {
                     text: "Dev",
                     color: "text-gold",
                     position: "right-[100%] bottom-[30%]",
-                    size: "text-7xl",
+                    size: "text-[16cqw]",
                     zIndex: 40
                 }}
                 principal_image={{
                     src: soleil,
                     alt: "soleil",
                     position: "right-[5%] bottom-[1%]",
-                    size: "w-112.5",
+                    size: "w-[min(450px,40vw)]",
                     zIndex: 10
                 }}
                 clouds={[
@@ -72,7 +72,7 @@ function ProjectsSection() {
                         src: nuage_allonge,
                         alt: "nuage allonge",
                         position: "right-[20%] bottom-[-7%]",
-                        size: "w-112.5",
+                        size: "w-full",
                         zIndex: 20
                     }
                 ]}

@@ -46,13 +46,13 @@ const ProjectsButton: React.FC<ProjectsButtonProps> = ({ text, principal_image, 
                 zIndex: principal_image.zIndex,
             }}
         >
-            <div className="relative">
+            <div className={`@container relative ${principal_image.size}`}>
 
                 {/* Principal image */}
                 <img
                     src={principal_image.src}
                     alt={principal_image.alt}
-                    className={`relative block object-contain ${principal_image.size}`}
+                    className="relative block object-contain w-full"
                     style={{
                         zIndex: principal_image.zIndex,
                     }}
