@@ -4,7 +4,7 @@ function AboutMe() {
     return (
         <div>
             <PageContent>
-                <h1 className="titleHome">A propos</h1>
+                <h1>A propos</h1>
             </PageContent>
         </div>
     )

@@ -36,6 +36,10 @@ const ProjectsButton: React.FC<ProjectsButtonProps> = ({ text, principal_image, 
             onClick={() => navigate(to)}
             className={`
                 ${css.projectButton}
+                absolute
+                block
+                cursor-pointer
+                text-left
                 ${principal_image.position}
             `}
             style={{
@@ -59,11 +63,9 @@ const ProjectsButton: React.FC<ProjectsButtonProps> = ({ text, principal_image, 
                     className={`absolute
                                 ${text.size}
                                 ${text.position}
-                                m-0
                                 leading-none
                                 whitespace-nowrap
                                 ${text.color}
-                                ${css.text}
                         `}
                     style={{
                         zIndex: text.zIndex,

@@ -18,7 +18,7 @@ function ProjectsSection() {
                 to={graphicPath}
                 text={{
                     text: "Graphismes",
-                    color: "!text-white",
+                    color: "text-white",
                     position: "left-[55%] top-[25%]",
                     size: "text-7xl",
                     zIndex: 40
@@ -55,7 +55,7 @@ function ProjectsSection() {
                 to={computerPath}
                 text={{
                     text: "Dev",
-                    color: "!text-gold",
+                    color: "text-gold",
                     position: "right-[100%] bottom-[30%]",
                     size: "text-7xl",
                     zIndex: 40

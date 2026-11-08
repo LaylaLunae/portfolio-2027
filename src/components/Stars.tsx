@@ -19,17 +19,12 @@ function Stars({ count = 25, minSize = 1, maxSize = 3, margin = 2 }: StarsProps)
             {stars.map((star, index) => (
                 <span
                     key={index}
+                    className="pointer-events-none absolute -translate-x-1/2 -translate-y-1/2 rounded-full bg-white opacity-95"
                     style={{
-                        position: 'absolute',
                         left: `${star.x}%`,
                         top: `${star.y}%`,
                         width: `${star.size}px`,
                         height: `${star.size}px`,
-                        borderRadius: '50%',
-                        backgroundColor: 'var(--white)',
-                        opacity: 0.95,
-                        transform: 'translate(-50%, -50%)',
-                        pointerEvents: 'none',
                     }}
                 />
             ))}

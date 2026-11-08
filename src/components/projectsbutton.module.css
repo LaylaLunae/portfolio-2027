@@ -1,17 +1,7 @@
+/* Effet de survol : opacité + élévation + ombre, animés ensemble */
 .projectButton {
-    background: transparent;
-    border: none;
-    padding: 0;
-    cursor: pointer;
-    text-align: left;
-    display: block;
-    position: absolute;
     opacity: 0.85;
     transition: opacity 0.3s ease-in-out, transform 0.3s ease-in-out, filter 0.3s ease-in-out;
-}
-
-.projectButton:focus {
-    outline: none;
 }
 
 .projectButton:hover {
