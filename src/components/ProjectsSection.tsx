@@ -12,7 +12,7 @@ function ProjectsSection() {
     const computerPath = sub_pages.find(p => p.id == 5)?.path || '/';
 
     return (
-        <div className="relative w-full h-full">
+        <div className="grid w-full h-full *:col-start-1 *:row-start-1">
             {/* Graphics section */}
             <ProjectsButton
                 to={graphicPath}
@@ -26,7 +26,7 @@ function ProjectsSection() {
                 principal_image={{
                     src: lune,
                     alt: "lune",
-                    position: "left-[2%] top-0",
+                    position: "self-start justify-self-start ml-[2%]",
                     size: "w-[min(450px,40vw)]",
                     zIndex: 20
                 }}
@@ -63,7 +63,7 @@ function ProjectsSection() {
                 principal_image={{
                     src: soleil,
                     alt: "soleil",
-                    position: "right-[5%] bottom-[1%]",
+                    position: "self-end justify-self-end mr-[5%] mb-[1vh]",
                     size: "w-[min(450px,40vw)]",
                     zIndex: 10
                 }}

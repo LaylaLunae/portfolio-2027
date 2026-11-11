@@ -36,7 +36,7 @@ const ProjectsButton: React.FC<ProjectsButtonProps> = ({ text, principal_image, 
             onClick={() => navigate(to)}
             className={`
                 ${css.projectButton}
-                absolute
+                relative
                 block
                 cursor-pointer
                 text-left
