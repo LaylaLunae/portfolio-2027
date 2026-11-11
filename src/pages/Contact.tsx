@@ -4,7 +4,7 @@ function Contact() {
     return (
         <div>
             <PageContent>
-                <h1 className="titleHome">Contact</h1>
+                <h1>Contact</h1>
             </PageContent>
         </div>
     )

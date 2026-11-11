@@ -4,7 +4,7 @@ function GraphicDesign() {
     return (
         <div>
             <PageContent>
-                <h1 className="titleHome">Graphismes</h1>
+                <h1>Graphismes</h1>
             </PageContent>
         </div>
     )

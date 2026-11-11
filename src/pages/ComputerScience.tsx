@@ -4,7 +4,7 @@ function ComputerScience() {
     return (
         <div>
             <PageContent>
-                <h1 className="titleHome">Projets informatiques</h1>
+                <h1>Projets informatiques</h1>
             </PageContent>
         </div>
     )

@@ -1,9 +1,9 @@
 import ProjectsButton from "./ProjectsButton"
-import lune from '../assets/lune.svg';
-import nuage_moyen from '../assets/nuages/nuage-moyen.svg';
-import petit_nuage from '../assets/nuages/petit-nuage.svg';
-import soleil from '../assets/soleil.svg';
-import nuage_allonge from '../assets/nuages/nuage-allonge.svg';
+import lune from '../assets/images/lune.svg';
+import nuage_moyen from '../assets/images/nuages/nuage-moyen.svg';
+import petit_nuage from '../assets/images/nuages/petit-nuage.svg';
+import soleil from '../assets/images/soleil.svg';
+import nuage_allonge from '../assets/images/nuages/nuage-allonge.svg';
 import { getAllPages } from "../configs/PageData";
 
 function ProjectsSection() {
@@ -12,22 +12,22 @@ function ProjectsSection() {
     const computerPath = sub_pages.find(p => p.id == 5)?.path || '/';
 
     return (
-        <div className="relative w-full h-full">
+        <div className="grid w-full h-full *:col-start-1 *:row-start-1">
             {/* Graphics section */}
             <ProjectsButton
                 to={graphicPath}
                 text={{
                     text: "Graphismes",
-                    color: "!text-white",
+                    color: "text-white",
                     position: "left-[55%] top-[25%]",
-                    size: "text-7xl",
+                    size: "text-[16cqw]",
                     zIndex: 40
                 }}
                 principal_image={{
                     src: lune,
                     alt: "lune",
-                    position: "left-[2%] top-0",
-                    size: "w-112.5",
+                    position: "self-start justify-self-start ml-[2%]",
+                    size: "w-[min(450px,40vw)]",
                     zIndex: 20
                 }}
                 clouds={[
@@ -35,14 +35,14 @@ function ProjectsSection() {
                         src: nuage_moyen,
                         alt: "nuage moyen",
                         position: "left-[-15%] top-[43%]",
-                        size: "w-112.5",
+                        size: "w-full",
                         zIndex: 30
                     },
                     {
                         src: petit_nuage,
                         alt: "petit nuage",
                         position: "left-[15%] top-[20%]",
-                        size: "w-60",
+                        size: "w-[53.33%]",
                         zIndex: 10
                     }
                 ]}
@@ -55,16 +55,16 @@ function ProjectsSection() {
                 to={computerPath}
                 text={{
                     text: "Dev",
-                    color: "!text-gold",
+                    color: "text-gold",
                     position: "right-[100%] bottom-[30%]",
-                    size: "text-7xl",
+                    size: "text-[16cqw]",
                     zIndex: 40
                 }}
                 principal_image={{
                     src: soleil,
                     alt: "soleil",
-                    position: "right-[5%] bottom-[1%]",
-                    size: "w-112.5",
+                    position: "self-end justify-self-end mr-[5%] mb-[1vh]",
+                    size: "w-[min(450px,40vw)]",
                     zIndex: 10
                 }}
                 clouds={[
@@ -72,7 +72,7 @@ function ProjectsSection() {
                         src: nuage_allonge,
                         alt: "nuage allonge",
                         position: "right-[20%] bottom-[-7%]",
-                        size: "w-112.5",
+                        size: "w-full",
                         zIndex: 20
                     }
                 ]}

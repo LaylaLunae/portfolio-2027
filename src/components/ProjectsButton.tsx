@@ -36,19 +36,23 @@ const ProjectsButton: React.FC<ProjectsButtonProps> = ({ text, principal_image, 
             onClick={() => navigate(to)}
             className={`
                 ${css.projectButton}
+                relative
+                block
+                cursor-pointer
+                text-left
                 ${principal_image.position}
             `}
             style={{
                 zIndex: principal_image.zIndex,
             }}
         >
-            <div className="relative">
+            <div className={`@container relative ${principal_image.size}`}>
 
                 {/* Principal image */}
                 <img
                     src={principal_image.src}
                     alt={principal_image.alt}
-                    className={`relative block object-contain ${principal_image.size}`}
+                    className="relative block object-contain w-full"
                     style={{
                         zIndex: principal_image.zIndex,
                     }}
@@ -59,12 +63,9 @@ const ProjectsButton: React.FC<ProjectsButtonProps> = ({ text, principal_image, 
                     className={`absolute
                                 ${text.size}
                                 ${text.position}
-                                m-0
-                                font-quattrocento
                                 leading-none
                                 whitespace-nowrap
                                 ${text.color}
-                                ${css.text}
                         `}
                     style={{
                         zIndex: text.zIndex,

@@ -1,33 +1,44 @@
 @import "tailwindcss";
+@import "./assets/fonts/font.css";
 
-:root {
-  --deep-purple: #2a1541;
-  --gold: #e1983e;
-  --white: #f1efef;
-  --red: #9E1B1E;
-  --light-purple: #8C74B2;
+/*
+  Project rules for CSS:
+  - index.css    : tokens (@theme) + base styles (@layer base)
+  - Tailwind     : layout, spacing, colors, gradients
+  - .module.css  : complex effects only (combined transitions, keyframes)
+  - style={{}}   : values ​​calculated in JS (star positions, zIndex derived from the config)
+  A single property should originate from only one place.
+*/
+
+/* Classes : bg-gold, text-red, font-quattrocento, and so on.
+   CSS variables : --color-gold, --font-quattrocento, and so on. */
+@theme {
+  --color-deep-purple: #2a1541;
+  --color-gold: #e1983e;
+  --color-white: #f1efef;
+  --color-red: #9e1b1e;
+  --color-light-purple: #8c74b2;
+
+  --font-josefin: "Josefin Sans", sans-serif;
+  --font-quattrocento: "Quattrocento", serif;
 }
 
-html,
-body {
-  margin: 0;
-  padding: 0;
-  width: 100%;
-  min-height: 100vh;
-  background-color: var(--deep-purple);
-  color: var(--white);
-  font-family: "Josefin Sans", sans-serif;
-}
+@layer base {
+  body {
+    min-height: 100vh;
+    background-color: var(--color-deep-purple);
+    color: var(--color-white);
+    font-family: var(--font-josefin);
+  }
 
-h1,
-h2,
-h3,
-h4,
-h5,
-h6 {
-  font-family: "Quattrocento", serif;
-  color: var(--gold);
-  font-weight: normal;
-  margin: 0;
-  text-align: center;
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    font-family: var(--font-quattrocento);
+    color: var(--color-gold);
+    text-align: center;
+  }
 }
