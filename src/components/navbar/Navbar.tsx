@@ -2,7 +2,7 @@ import { getNavbarPages } from '../../configs/PageData';
 import ribbon from '../../assets/images/navbar.svg';
 import NavItem from './NavItem';
 
-const navLayout = "@container fixed inset-x-0 top-5 z-100 mx-auto grid w-[clamp(32rem,45vw,56rem)]";
+const navLayout = "@container fixed inset-x-0 top-(--navbar-top) z-100 mx-auto grid w-(--navbar-width)";
 const sameCell = "col-start-1 row-start-1";
 
 function Navbar() {

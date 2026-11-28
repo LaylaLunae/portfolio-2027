@@ -24,6 +24,12 @@
 }
 
 @layer base {
+  :root {
+    --navbar-top: 1.25rem;
+    --navbar-width: clamp(32rem, 45vw, 56rem);
+    --navbar-height: calc(var(--navbar-width) * 77 / 685);
+  }
+
   body {
     min-height: 100vh;
     background-color: var(--color-deep-purple);
