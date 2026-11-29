@@ -4,14 +4,16 @@ import NavSelector from './NavSelector';
 
 interface NavItemProps {
     page: PageData;
+    onNavigate?: () => void;
 }
 
-function NavItem({ page }: NavItemProps) {
+function NavItem({ page, onNavigate }: NavItemProps) {
     return (
         <li>
             <NavLink
                 to={page.path}
-                className="relative inline-block font-quattrocento text-[3.25cqw] text-white"
+                className="relative inline-block font-quattrocento text-white"
+                onClick={onNavigate}
             >
                 {({ isActive }) => (
                     <>
