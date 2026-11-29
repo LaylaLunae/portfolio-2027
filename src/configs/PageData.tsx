@@ -54,3 +54,7 @@ const Pages: PageData[] = [
 export const getAllPages = (): PageData[] => {
     return Pages;
 };
+
+export const getNavbarPages = (): PageData[] => {
+    return Pages.filter(page => page.navbar);
+};

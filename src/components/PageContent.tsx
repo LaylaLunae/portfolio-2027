@@ -1,24 +1,15 @@
 import type { ReactNode } from 'react';
 
-
 interface PageContentProps {
     children: ReactNode;
     className?: string;
-    topPadding?: string;
 }
 
-function PageContent({ children, className = "", topPadding = "6rem" }: PageContentProps) {
+const belowNavbar = "pt-[calc(var(--navbar-top)+var(--navbar-height)+2rem)]";
+
+function PageContent({ children, className = "" }: PageContentProps) {
     return (
-        <div
-            className={`
-                relative
-                h-full
-                px-10
-                w-full
-                ${className}
-            `}
-            style={{ paddingTop: topPadding }}
-        >
+        <div className={`relative h-full w-full px-10 ${belowNavbar} ${className}`}>
             {children}
         </div>
     );
